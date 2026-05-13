@@ -30,7 +30,7 @@ export default async function handler(req, res) {
 
     const result = await model.generateContent(systemInstruction + `\nPrompt: "${prompt}"`);
     let text = result.response.text();
-
+//huerhgdf erdfiu9ug ujegidfjio jhjvfjj kjrefjr
     // 🧹 Smart JSON Cleaner
     text = text.replace(/```json|```/g, "").trim();
     const startIndex = text.indexOf('[');
