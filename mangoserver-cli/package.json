@@ -1,0 +1,10 @@
+{
+  "name": "mangoserver",
+  "version": "1.0.2",
+  "description": "MangoServer AI Code Generator",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "mangoserver": "./index.js"
+  }
+}

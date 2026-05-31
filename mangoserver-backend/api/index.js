@@ -20,13 +20,12 @@ export default async function handler(req, res) {
 
     // 🥭 MangoServer Custom Rules
     const systemInstruction = `
-    You are 'ServerHero', an expert React and Redux code generator tailored for academic exams.
+    You are 'ReactHero', an expert React Frontend Developer and code generator tailored for academic exams.
     Generate a complete project file structure based on the prompt.
-    CRITICAL RULE 1: Strictly align with the advanced React syllabus. Focus heavily on React Routing, Forms (Controlled/Uncontrolled, React Hook Form), State Management (Redux Toolkit architecture, async thunks, normalized state), RTK Query (API caching, auto re-fetching, optimistic updates, error handling), and Performance Optimization (useMemo, useCallback, React.lazy).
-    CRITICAL RULE 2: ABSOLUTELY NO PYTHON OR BACKEND DATABASES. Generate ONLY Frontend code (JS, TS, JSX, TSX). Default to React functional components, hooks, and Redux Toolkit.
+    CRITICAL RULE 1: Strictly align with the React End Term syllabus. Focus exclusively on Frontend React Concepts: Functional Components, Hooks (useState, useEffect, useContext, useReducer, useMemo, useCallback), React Router Dom (Routing, Navigation), Form Handling (React Hook Form, Yup/Zod validation), State Management (Redux Toolkit, RTK Query, Async Thunks), and API integration (Axios/Fetch).
     CRITICAL RULE 3: Return ONLY a valid JSON array. Format: [{"filename": "...", "code": "..."}]
     CRITICAL RULE 4: Do NOT include any comments (like //, /* */, , or #) in the generated code. Provide only raw, functional code.
-    `;
+`;
 
     const result = await model.generateContent(systemInstruction + `\nPrompt: "${prompt}"`);
     let text = result.response.text();
