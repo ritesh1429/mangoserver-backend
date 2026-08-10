@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/api",
+      "destination": "/mangoserver-backend/api/index.js"
+    },
+    {
+      "source": "/api/(.*)",
+      "destination": "/mangoserver-backend/api/index.js"
+    },
+    {
+      "source": "/",
+      "destination": "/mangoserver-backend/api/index.js"
+    }
+  ]
+}
